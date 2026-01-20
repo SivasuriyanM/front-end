@@ -1,0 +1,54 @@
+@use "../abstracts/variables";
+@use "../abstracts/mixins";
+.products {
+  padding: variables.$spacing-lg;
+  background-color: variables.$color-bg-main;
+  color: variables.$color-primary;
+
+  &__section {
+    max-width: variables.$max-width;
+    margin: 0 auto;
+    padding: variables.$spacing-lg;
+    background-color: variables.$color-bg-white;
+    border: 1px solid variables.$color-border;
+    border-radius: variables.$radius-md;
+  }
+
+  &__header {
+    margin-bottom: variables.$spacing-lg;
+  }
+
+  &__title {
+    font-size: 2rem;
+  }
+
+  &__status,
+  &__error {
+    @include mixins.flex-center;
+    margin-bottom: variables.$spacing-md;
+    padding: variables.$spacing-md;
+    border-radius: variables.$radius-sm;
+  }
+
+  &__status {
+     color: variables.$color-status-text;
+    background-color: variables.$color-status-bg;
+  }
+
+  &__error {
+    color: variables.$color-error-text;
+    background-color: variables.$color-error-bg;
+  }
+
+  &__list {
+     display: flex;
+  flex-wrap: wrap;
+  gap: variables.$spacing-lg;
+  list-style: none;
+  }
+
+  &__item {
+   flex: 1 1 280px;
+  display: flex;
+  }
+}

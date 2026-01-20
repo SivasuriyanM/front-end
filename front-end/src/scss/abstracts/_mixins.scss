@@ -1,0 +1,13 @@
+@use "../abstracts/variables";
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+}
+
+@mixin card {
+  padding: variables.$spacing-md;
+  border: 1px solid variables.$color-border;
+  border-radius: variables.$radius-sm;
+  background-color: variables.$color-card-bg;
+}
